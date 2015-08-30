@@ -1,4 +1,4 @@
-## Default Config ##
+## Default Config
 
 	Lumberjack {
 		break {
@@ -63,11 +63,11 @@
 	preventJobFarming=false
 	salarydelay=300
 
-## Job Rewards ##
+## Job Rewards
 
 When a player does something relating to their job, such as breaking or placing blocks, they are given experience towards their current job as well as money. These two values, experience and pay, can be changed for each individual item. As well as that, new items can be added to the job and new jobs can be created. Details on creating new jobs can be found on the [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs) page.
 
-## Salaries ##
+## Salaries
 
 Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See Job Settings). The salary for each individual job can be changed by changing the value of "salary=" to a number of your choosing.
 
@@ -75,14 +75,14 @@ Each job in Total Economy has a set salary that is paid out every 5 minutes by d
 
 The jobs.conf file contains different settings that change the way Jobs work. The current settings include:
 
- * ### jobs ###
+* ### jobs
 
 This is a comma seperated list of all of the jobs that are available. When creating a job, the name of that new job must be added to this list.
 
- * ### preventjobfarming ###
+ * ### preventjobfarming
 
 When set to true and a player breaks a block that relates to their job, players will not receive the block that is destroyed but instead receive only the experience and money reward.
 
- * ### salarydelay ###
+ * ### salarydelay
 
 This setting determines how often, in seconds, player's salaries are paid out. By default, this setting is set to 300 seconds or 5 minutes.
