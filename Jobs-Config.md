@@ -62,3 +62,15 @@
 	jobs="Miner,Lumberjack"
 	preventJobFarming=false
 	salarydelay=5
+
+## Job Rewards ##
+
+When a player does something relating to their job, such as breaking or placing blocks, they are given experience towards their current job as well as money. These two values, experience and pay, can be changed for each individual item. As well as that, new items can be added to the job and new jobs can be created. Details on creating new jobs can be found on the [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs) page.
+
+## Salaries ##
+
+Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See Job Settings). The salary for each individual job can be changed by changing the value of "salary=" to a number of your choosing.
+
+## Job Settings ##
+
+The jobs.conf file contains different settings in order
