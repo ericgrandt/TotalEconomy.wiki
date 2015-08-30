@@ -1,4 +1,4 @@
-## Default Content ##
+## Default Config ##
 
     features {
         jobs {
