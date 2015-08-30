@@ -1,4 +1,4 @@
-* [Home](https://github.com/Erigitic/TotalEconomy/wiki)
+[Home](https://github.com/Erigitic/TotalEconomy/wiki)
 
 ## Configs ##
 * [Main Config](https://github.com/Erigitic/TotalEconomy/wiki/Main-Config)
