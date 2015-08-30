@@ -1,3 +1,5 @@
+There is no need to change anything in this file as it is all done automatically by the plugin.
+
 ## Example Config ##
 
     "[UUID]" {
