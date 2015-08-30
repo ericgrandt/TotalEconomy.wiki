@@ -1,3 +1,5 @@
+The totaleconomy.conf file contains information on what features are enabled/disabled as well as the starting balance for new players and the currency symbol.
+
 ## Default Config ##
 
     features {
