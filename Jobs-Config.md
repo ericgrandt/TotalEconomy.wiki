@@ -77,12 +77,12 @@ The jobs.conf file contains different settings that change the way Jobs work. Th
 
 * **jobs**
 
-This is a comma seperated list of all of the jobs that are available. When creating a job, the name of that new job must be added to this list.  
+  This is a comma seperated list of all of the jobs that are available. When creating a job, the name of that new job must be added to this list.  
 
 * **preventjobfarming**
 
-When set to true and a player breaks a block that relates to their job, players will not receive the block that is destroyed but instead receive only the experience and money reward.
+  When set to true and a player breaks a block that relates to their job, players will not receive the block that is destroyed but instead receive only the experience and money reward.
 
 * **salarydelay**
 
-This setting determines how often, in seconds, player's salaries are paid out. By default, this setting is set to 300 seconds or 5 minutes.
+  This setting determines how often, in seconds, player's salaries are paid out. By default, this setting is set to 300 seconds or 5 minutes.
