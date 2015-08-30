@@ -18,4 +18,4 @@ Everything inside of:
         ...
     }
 
-Relates
+Corresponds to a feature of Total Economy. They can be disabled by changing the value of the variable to false and re-enabled by changing the value back to true.
