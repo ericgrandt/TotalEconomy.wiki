@@ -1,4 +1,4 @@
-There is no need to change anything in this file as it is all done automatically by the plugin.
+This config file stores all user information including their balance, their current job, job stats, aswell as different settings such as whether or not job notifications are turned on.
 
 ## Example Config ##
 
