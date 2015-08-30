@@ -73,15 +73,15 @@ Each job in Total Economy has a set salary that is paid out every 5 minutes by d
 
 ## Job Settings ##
 
-The jobs.conf file contains different settings that change the way Jobs work. The current settings include:
+The jobs.conf file contains different settings that change the way Jobs work. The current settings include:  
 
 * ### jobs
 
-This is a comma seperated list of all of the jobs that are available. When creating a job, the name of that new job must be added to this list.
+This is a comma seperated list of all of the jobs that are available. When creating a job, the name of that new job must be added to this list.  
 
  * ### preventjobfarming
 
-When set to true and a player breaks a block that relates to their job, players will not receive the block that is destroyed but instead receive only the experience and money reward.
+When set to true and a player breaks a block that relates to their job, players will not receive the block that is destroyed but instead receive only the experience and money reward.  
 
  * ### salarydelay
 
