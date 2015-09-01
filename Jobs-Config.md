@@ -81,7 +81,7 @@ The jobs.conf file contains different settings that change the way Jobs work. Th
 
 * **preventjobfarming**
 
-  When set to true and a player breaks a block that relates to their job, players will not receive the block that is destroyed but instead receive only the experience and money reward.
+  When set to true, blocks broken that relate to the player's job will not drop, but instead be destroyed. The player will still receive the corresponding money and experience reward.
 
 * **salarydelay**
 
