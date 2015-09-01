@@ -69,7 +69,7 @@ When a player does something relating to their job, such as breaking or placing 
 
 ## Salaries
 
-Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See [Job Settings](https://github.com/Erigitic/TotalEconomy/wiki/Jobs-Config#job-settings)). The salary for each individual job can be changed by changing the value of "salary=" to a number of your choosing.
+Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See [Job Settings](https://github.com/Erigitic/TotalEconomy/wiki/Jobs-Config#job-settings)). The salary for each individual job can be changed by changing the value of "salary" to a number of your choosing.
 
 ## Job Settings
 
