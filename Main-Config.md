@@ -24,7 +24,7 @@ Corresponds to a feature of Total Economy. Each individual feature can be disabl
 
 ## Starting Balance ##
 
-The starting balance, represented by "startbalance" in the config, is used in order to set the default starting balance for brand new players to your server. The starting balance can be changed by replacing the 100 in "startbalance=100" with whatever integer value you would like.
+The starting balance, represented by "startbalance" in the config, is used in order to set the default starting balance for brand new players to your server. The starting balance can be changed by replacing the 100 in "startbalance=100" with whatever value you would like.
 
 ## Currency Symbol ##
 
