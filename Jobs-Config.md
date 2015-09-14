@@ -12,7 +12,7 @@
 			}
 		}
 		place {
-		        sapling {
+		    sapling {
 				expreward="1"
 				pay="0.10"
 			}
