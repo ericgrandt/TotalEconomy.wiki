@@ -92,3 +92,11 @@ The jobs.conf file contains different settings that change the way Jobs work. Th
 * **salarydelay**
 
   This setting determines how often, in seconds, player's salaries are paid out. By default, this setting is set to 300 seconds or 5 minutes.
+
+## Individual Job Settings
+
+Every individual job has a few settings that can be changed. These settings are:
+
+    disablesalary (true = salary is disabled for this job, false = salary is enabled for this job)
+    permission (The jobs permission. NOTE: You can disable job permissions from the main config file)
+    salary (Value representing the jobs salary)
