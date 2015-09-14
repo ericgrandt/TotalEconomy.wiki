@@ -45,11 +45,14 @@ Each action must end with opening and closing curly braces. Example:
 As stated above, you can have as many actions as you want for your job or just a single action.
 
 ### Rewardables ###
-The next thing that is needed in order to make your own custom job are objects that will reward the player with experience and money. These objects can be blocks or mobs. These objects must be placed in there corresponding action. If you want to have players be rewarded for breaking iron ore and placing logs, then your config would look something like this:
+The next thing that is needed in order to make your own custom job are objects that will reward the player with experience and money. These objects can be blocks or mobs. These objects must be placed in there corresponding action with an opening and closing curly brace. If you want to have players be rewarded for breaking iron ore and coal ore as well as be rewarded for placing logs, then your config would look something like this:
 
     CustomJob {
         break {
             iron_ore {
+
+            }
+            coal_ore {
 
             }
         }
@@ -63,18 +66,22 @@ The next thing that is needed in order to make your own custom job are objects t
         salary=20
     }
 
-The last thing that is needed with the rewardables are the values that determine how much experience and money the player is rewarded with. These two variables are:
+The last thing that is needed with the rewardables are the variables that determine how much experience and money the player is rewarded with. These two variables are:
 
     expreward
     pay
 
-Both of these values take in a string, in other words, the value must be surrounded by " ". A completed example of your custom job will look something like this:
+Both of these variables take in a string, in other words, the value must be surrounded by " ". A completed example of your custom job will look something like this:
 
     CustomJob {
         break {
             iron_ore {
                 expreward="20"
                 pay="30"
+            }
+            coal_ore {
+                expreward="10"
+                pay="10"
             }
         }
         place {
