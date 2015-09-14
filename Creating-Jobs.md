@@ -71,7 +71,7 @@ The last thing that is needed with the rewardables are the variables that determ
     expreward
     pay
 
-Both of these variables take in a string, in other words, the value must be surrounded by " ". A completed example of your custom job will look something like this:
+Both of these variables take in a string, in other words, the value of the variable must be surrounded by " ". A completed example of your custom job will look something like this:
 
     CustomJob {
         break {
