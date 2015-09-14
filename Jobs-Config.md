@@ -79,7 +79,7 @@ Some jobs have a permission that can be used to restrict certain jobs to certain
 
 ## Salaries
 
-Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See [Job Settings](https://github.com/Erigitic/TotalEconomy/wiki/Jobs-Config#job-settings)). The salary for each individual job can be changed by changing the value of "salary" to a number of your choosing. As well as this, each job can have the salary disabled by changing the value of disablesalary to true.
+Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See [Job Settings](https://github.com/Erigitic/TotalEconomy/wiki/Jobs-Config#job-settings)). The salary for each individual job can be changed by changing the value of "salary" to a number of your choosing. As well as this, each job can have its salary disabled by changing the value of disablesalary to true.
 
 ## Job Settings
 
