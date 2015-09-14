@@ -23,7 +23,7 @@ Example:
     }
 
 ### Job Actions ###
-The next thing that is needed is one or more actions that will reward the player experience and money. The actions that can be used include:
+The next thing that is needed is one or more actions that will reward the player with experience and money. The actions that can be used include:
 
     break (Checks for when a player breaks a block)
     place (Checks for when a player places a block)
@@ -37,8 +37,25 @@ Each action must end with opening and closing curly braces. Example:
         place {
 
         }
+        disablesalary=false
+        permission="totaleconomy.job.jobname"
+        salary=20
     }
 
 As stated above, you can have as many actions as you want for your job or just a single action.
 
 ### Rewardables ###
+The last thing that is needed in order to make your own custom job are objects that will reward the player with experience and money. These objects can be blocks or mobs. These objects must be placed in the corresponding action. Example:
+
+    JobName {
+        break {
+            iron_ore {
+            }
+        }
+        place {
+
+        }
+        disablesalary=false
+        permission="totaleconomy.job.jobname"
+        salary=20
+    }
