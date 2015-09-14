@@ -7,4 +7,7 @@
 
 ## Permissions ##
 * [Command Permissions](https://github.com/Erigitic/TotalEconomy/wiki/Command-Permissions)
-* [Job Permissions](https://github.com/Erigitic/TotalEconomy/wiki/Job Permissions)
+* [Job Permissions](https://github.com/Erigitic/TotalEconomy/wiki/Job-Permissions)
+
+## Jobs ##
+* [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs)
