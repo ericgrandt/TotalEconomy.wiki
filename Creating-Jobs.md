@@ -91,7 +91,7 @@ Both of these variables take in a string, in other words, the value of the varia
             }
         }
         disablesalary=false
-        permission="totaleconomy.job.customjob "
+        permission="totaleconomy.job.customjob"
         salary=20
     }
 
