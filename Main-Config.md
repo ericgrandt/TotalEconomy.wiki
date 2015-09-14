@@ -5,12 +5,14 @@ The totaleconomy.conf file contains information on what features are enabled/dis
     features {
         jobs {
             enable=true
+            permissions=false
             salary=true
         }
         shopkeeper=true
     }
     startbalance=100
     symbol="$"
+
 
 ## Enabling/Disabling Features ##
 
