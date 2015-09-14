@@ -95,7 +95,7 @@ Both of these variables take in a string, in other words, the value of the varia
         salary=20
     }
 
-You now have a job called CustomJob that rewards players for breaking iron ore as well as for placing logs. You have also created your own permission for the job, set your job's salary, and set whether or not your job pays out a salary. Now the last thing you have to do is add your job to the list of jobs at the bottom of the jobs configuration file. This will look something like this:
+You now have a job called CustomJob that rewards players for breaking iron ore and coal ore as well as for placing logs. You have also created your own permission for the job, set your job's salary, and set whether or not your job pays out a salary. Now the last thing you have to do is add your job to the list of jobs at the bottom of the jobs configuration file. This will look something like this:
 
     jobs="Miner, Lumberjack"
 
