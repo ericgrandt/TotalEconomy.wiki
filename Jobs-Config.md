@@ -12,11 +12,13 @@
 			}
 		}
 		place {
-			sapling {
+		        sapling {
 				expreward="1"
 				pay="0.10"
 			}
 		}
+		disablesalary=false
+		permission="totaleconomy.job.lumberjack"
 		salary=20
 	}
 	Miner {
@@ -54,14 +56,18 @@
 				pay="2.00"
 			}
 		}
+		disablesalary=false
+		permission="totaleconomy.job.miner"
 		salary=20
 	}
 	Unemployed {
+		disablesalary=false
 		salary=20
 	}
-	jobs="Miner,Lumberjack"
+	jobs="Miner, Lumberjack"
 	preventJobFarming=false
 	salarydelay=300
+
 
 ## Job Rewards
 
