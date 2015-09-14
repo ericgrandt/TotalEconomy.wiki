@@ -7,8 +7,23 @@ The first thing that is needed to create your own job is the name of your job. T
 
     }
 
+### Job Settings ###
+There are a few settings that MUST be included within the opening and closing curly brace of your job. These settings are:
+
+    disablesalary (true = salary is disabled, false = salary is enabled)
+    permission (totaleconomy.job.[jobname]) (Replace [jobname] with your lowercase job name)
+    salary (Value representing the jobs salary)
+
+Example:
+    
+    JobName {
+        disablesalary=false
+        permission="totaleconomy.job.jobname"
+        salary=20
+    }
+
 ### Job Actions ###
-Each job can contain one or more actions that will reward the player experience and money. The actions that can be used include:
+The next thing that is needed is one or more actions that will reward the player experience and money. The actions that can be used include:
 
     break (Checks for when a player breaks a block)
     place (Checks for when a player places a block)
@@ -25,3 +40,5 @@ Each action must end with opening and closing curly braces. Example:
     }
 
 As stated above, you can have as many actions as you want for your job or just a single action.
+
+### Rewardables ###
