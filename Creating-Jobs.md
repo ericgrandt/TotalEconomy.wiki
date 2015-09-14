@@ -45,7 +45,7 @@ Each action must end with opening and closing curly braces. Example:
 As stated above, you can have as many actions as you want for your job or just a single action.
 
 ### Rewardables ###
-The next thing that is needed in order to make your own custom job are objects that will reward the player with experience and money. These objects can be blocks or mobs. These objects must be placed in there corresponding action with an opening and closing curly brace. If you want to have players be rewarded for breaking iron ore and coal ore as well as be rewarded for placing logs, then your config would look something like this:
+The next thing that is needed in order to make your own custom job, are objects that will reward the player with experience and money. These objects can be blocks or mobs. These objects must be placed in there corresponding action with an opening and closing curly brace. If you want to have players be rewarded for breaking iron ore and coal ore as well as be rewarded for placing logs, then your config would look something like this:
 
     CustomJob {
         break {
