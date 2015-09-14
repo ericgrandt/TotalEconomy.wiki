@@ -73,9 +73,13 @@
 
 When a player does something relating to their job, such as breaking or placing blocks, they are given experience towards their current job as well as money. These two values, experience and pay, can be changed for each individual item. As well as that, new items can be added to the job and new jobs can be created. Details on creating new jobs can be found on the [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs) page.
 
+## Job Permissions
+
+Some jobs have a permission that can be used to restrict certain jobs to certain groups on your server.
+
 ## Salaries
 
-Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See [Job Settings](https://github.com/Erigitic/TotalEconomy/wiki/Jobs-Config#job-settings)). The salary for each individual job can be changed by changing the value of "salary" to a number of your choosing.
+Each job in Total Economy has a set salary that is paid out every 5 minutes by default (Can be changed. See [Job Settings](https://github.com/Erigitic/TotalEconomy/wiki/Jobs-Config#job-settings)). The salary for each individual job can be changed by changing the value of "salary" to a number of your choosing. As well as this, each job can have the salary disabled by changing the value of disablesalary to true.
 
 ## Job Settings
 
@@ -92,11 +96,3 @@ The jobs.conf file contains different settings that change the way Jobs work. Th
 * **salarydelay**
 
   This setting determines how often, in seconds, player's salaries are paid out. By default, this setting is set to 300 seconds or 5 minutes.
-
-## Individual Job Settings
-
-Every individual job has a few settings that can be changed. These settings are:
-
-    disablesalary (true = salary is disabled for this job, false = salary is enabled for this job)
-    permission (The jobs permission. NOTE: You can disable job permissions from the main config file)
-    salary (Value representing the jobs salary)
