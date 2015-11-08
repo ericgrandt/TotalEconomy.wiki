@@ -27,6 +27,8 @@ The next thing that is needed is one or more actions that will reward the player
 
     break (Checks for when a player breaks a block)
     place (Checks for when a player places a block)
+    kill (Checks for when a player kills an entity)
+    catch (Checks for when a player catches something while fishing)
 
 Each action must end with opening and closing curly braces. Example:
 
