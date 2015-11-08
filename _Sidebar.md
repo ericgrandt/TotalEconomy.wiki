@@ -10,5 +10,5 @@
 * [Job Permissions](https://github.com/Erigitic/TotalEconomy/wiki/Job-Permissions)
 
 ## Jobs ##
-* [Job Information)(https://github.com/Erigitic/TotalEconomy/wiki/Job-Information)
+* [Job Information](https://github.com/Erigitic/TotalEconomy/wiki/Job-Information)
 * [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs)
