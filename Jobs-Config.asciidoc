@@ -30,14 +30,14 @@ Lumberjack {
             pay="1"
         }
     }
-    disablesalary=false
-    permission="totaleconomy.job.lumberjack"
     place {
         sapling {
             expreward="1"
             pay="0.10"
         }
     }
+    disablesalary=false
+    permission="totaleconomy.job.lumberjack"
     salary=20
 }
 Miner {
@@ -84,7 +84,6 @@ Unemployed {
     salary=20
 }
 Warrior {
-    disablesalary=false
     kill {
         creeper {
             expreward="10"
@@ -99,6 +98,7 @@ Warrior {
             pay="1.00"
         }
     }
+    disablesalary=false
     permission="totaleconomy.job.warrior"
     salary=10
 }
