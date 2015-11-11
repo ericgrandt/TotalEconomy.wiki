@@ -11,4 +11,5 @@
 
 ## Jobs ##
 * [Job Information](https://github.com/Erigitic/TotalEconomy/wiki/Job-Information)
+* [Job Signs](https://github.com/Erigitic/TotalEconomy/wiki/Job-Signs)
 * [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs)
