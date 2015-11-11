@@ -1,4 +1,4 @@
-Jobs can be changed by utilizing a sign. In order to create a sign that will do this, you must have the first two lines filled out with the correct information.
+Jobs can be changed through the use of signs. In order to create a sign that will do this, you must have the first two lines filled out with the correct information.
 
 ## Line One
 The first line of the sign must contain:
@@ -23,4 +23,4 @@ Both of these will automatically be converted to **Miner** if the first line is 
 ***
 
 
-If both of the lines are correct then you should see the color of the two lines change. Also, when a player clicks on that sign their job will change to whatever was specified on the second line.
+If both of the lines are correct then you should see the color of the two lines change. Also, when a player clicks on that sign, their job will change to whatever was specified on the second line.
