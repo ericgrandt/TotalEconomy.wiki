@@ -27,7 +27,7 @@ Item Name       | Exp Reward | Money Reward
 ***
 
 ## Warrior
-Mine ore in order to gain experience and money.
+Kill enemies.
 
 #### Rewards
 Item Name  | Exp Reward | Money Reward
@@ -39,7 +39,7 @@ Zombie     | 10 exp     | $1.00
 ***
 
 ## Fisherman
-Mine ore in order to gain experience and money.
+Fish.
 
 #### Rewards
 Item Name    | Exp Reward | Money Reward
