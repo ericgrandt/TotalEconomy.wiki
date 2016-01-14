@@ -18,3 +18,6 @@
 
 #### Admin Pay Command ####
     totaleconomy.command.adminpay
+
+#### View Balance Command ####
+    totaleconomy.command.viewbalance
