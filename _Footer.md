@@ -1,3 +1,3 @@
 **Interested in supporting the developer of Total Economy?**
 
-https://www.patreon.com/erigitic
+Bitcoin | 133pZYExDNMZNPtKn1i9Fs7U4AFHqxM6ro
