@@ -2,13 +2,25 @@ The totaleconomy.conf file contains information on what features are enabled/dis
 
 ## Default Config ##
 
+    currency-plural=Dollars
+    currency-singular=Dollar
+    database {
+        enable=false
+        password="[PASSWORD]"
+        url="jdbc:mysql:[URL]:[PORT]"
+        user="[USERNAME]"
+    }
     features {
         jobs {
             enable=true
+            notifications=true
             permissions=false
             salary=true
         }
-        shopkeeper=true
+        moneycap {
+            amount=10000000
+            enable=false
+        }
     }
     startbalance=100
     symbol="$"
