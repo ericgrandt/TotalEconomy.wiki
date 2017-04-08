@@ -7,7 +7,7 @@ The totaleconomy.conf file contains information on what features are enabled/dis
     database {
         enable=false
         password="[PASSWORD]"
-        url="jdbc:mysql:[URL]:[PORT]"
+        url="jdbc:mysql://[URL]:[PORT]/"
         user="[USERNAME]"
     }
     features {
