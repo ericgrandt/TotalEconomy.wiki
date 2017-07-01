@@ -1,45 +1,52 @@
-The totaleconomy.conf file contains information on what features are enabled/disabled as well as the starting balance for new players and the currency symbol.
+The `totaleconomy.conf` file is the main configuration file for Total Economy. Features can be enabled/disabled from within, currency settings can be changed, database information can be set, and the save interval can be changed.
 
-## Default Config ##
+## Enabling/Disabling Features
 
-    currency-plural=Dollars
-    currency-singular=Dollar
-    database {
-        enable=false
-        password="[PASSWORD]"
-        url="jdbc:mysql://[URL]:[PORT]/"
-        user="[USERNAME]"
-    }
-    features {
-        jobs {
-            enable=true
-            notifications=true
-            permissions=false
-            salary=true
-        }
-        moneycap {
-            amount=10000000
-            enable=false
-        }
-    }
-    startbalance=100
-    symbol="$"
+Total Economy's features can be enabled/disabled to best suit the needs of your server. This can all be done from within the main configuration file. Everything within the code block below corresponds to a feature in Total Economy.
 
+```
+features {
+    ...
+}
+```
 
-## Enabling/Disabling Features ##
+These features can easily be disabled by setting the value to false, or enabled by setting the value to true.
 
-Everything inside of:
+## Currency Settings
 
-    features {
-        ...
-    }
+Currency settings can be found within the currency block:
 
-Corresponds to a feature of Total Economy. Each individual feature can be disabled by changing the value of the variable to false and re-enabled by changing the value back to true.
+```
+currency {
+    ...
+}
+```
 
-## Starting Balance ##
+Currently Total Economy only supports a single currency. The settings that can be changed for this currency include:
 
-The starting balance, represented by "startbalance" in the config, is used in order to set the default starting balance for brand new players to your server. The starting balance can be changed by replacing the 100 in "startbalance=100" with whatever value you would like.
+`currency-plural` - The plural form of the currency name (e.g. Dollars)  
+`currency-singular` - The singular form of the currency name (e.g. Dollar)  
+`symbol` - The currencies symbol (e.g. $)  
+`prefix-symbol` - Determines the location of the currency symbol. If true the symbol will be displayed to the left of the currency ($100). If false the symbol will be displayed to the right of the currency (100$).  
+`startbalance` - The starting balance for the currency
 
-## Currency Symbol ##
+## Save Interval
 
-The currency symbol, represented by "symbol" in the config, represents the currency type. This symbol will be displayed before the player's total balance.
+Total Economy saves the account configuration file every 30 seconds by default instead of saving changes immediately. To disable this and go back to saving the account configuration file as soon as changes are made, the value stored in `save-interval` can be set to 0.
+
+## Database Settings
+
+By default, database support is disabled and all accounts will be stored within the accounts configuration file. Database settings can be found within the database block:
+
+```
+database {
+    ...
+}
+```
+
+Database settings include:
+
+`enable` - Set to true to enable database support or false to disable it  
+`user` - The database username  
+`password` - The database password  
+`url` - The url of the database including the SQL system (MySQL, Postgres, etc.), by default set to mysql, the url of the database, and the port number.
