@@ -1,23 +1,33 @@
-#### Pay Command ####
-    totaleconomy.command.pay
+**Admin Pay**  
+`totaleconomy.command.adminpay`
 
-#### Balance Command ####
-    totaleconomy.command.balance
+**Balance**  
+`totaleconomy.command.balance`
 
-#### Job Command ####
-    totaleconomy.command.job
+**Balance Top**  
+`totaleconomy.command.balancetop`
 
-#### Job Set Command ####
-    totaleconomy.command.jobset
+**Job**  
+`totaleconomy.command.job`
 
-#### Job Toggle Command ####
-    totaleconomy.command.jobtoggle
+**Job Info**  
+`totaleconomy.command.job.info`
 
-#### Set Balance Command ####
-    totaleconomy.command.setbalance
+**Job Set**  
+`totaleconomy.command.job.set`  
+`totaleconomy.command.job.setother`
 
-#### Admin Pay Command ####
-    totaleconomy.command.adminpay
+**Job Reload**  
+`totaleconomy.command.job.reload`
 
-#### View Balance Command ####
-    totaleconomy.command.viewbalance
+**Job Toggle**  
+`totaleconomy.command.job.toggle`
+
+**Pay**  
+`totaleconomy.command.pay`
+
+**Set Balance**  
+`totaleconomy.command.setbalance`
+
+**View Balance**  
+`totaleconomy.command.viewbalance`
