@@ -40,7 +40,10 @@ By default, database support is disabled and all accounts will be stored within 
 
 ```
 database {
-    ...
+    enable=false
+    password=""
+    url="jdbc:mysql://[URL]:[PORT]/"
+    user=""
 }
 ```
 
