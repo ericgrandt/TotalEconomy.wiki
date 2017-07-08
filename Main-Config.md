@@ -43,7 +43,7 @@ database {
     enable=false
     user=""
     password=""
-    url="jdbc:mysql://[URL]:[PORT]/"
+    url="jdbc:mysql://[URL]:[PORT]/[DATABASE]"
 }
 ```
 
@@ -52,4 +52,6 @@ Database settings include:
 `enable` - Set to true to enable database support or false to disable it  
 `user` - The database username  
 `password` - The database password  
-`url` - The url of the database including the SQL system (MySQL, Postgres, etc.), by default set to mysql, the url of the database, and the port number.
+`url` - The url of the database including the SQL system (MySQL, Postgres, etc.), by default set to mysql, the url of the database, the port number, and the name of the database.
+
+**Be sure the create the database before starting the server**
