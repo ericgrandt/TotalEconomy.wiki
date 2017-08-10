@@ -43,7 +43,7 @@ database {
     enable=false
     user=""
     password=""
-    url="jdbc:mysql://[URL]:[PORT]/[DATABASE]"
+    url="mysql://[URL]:[PORT]/[DATABASE]"
 }
 ```
 
