@@ -73,4 +73,4 @@ Custom jobs can be created using the following steps:
     }
     ```
 
-Now you have a brand new custom job for you and your players to use.use.
+Now you have a brand new custom job for you and your players to use.
