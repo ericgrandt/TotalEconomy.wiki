@@ -23,4 +23,4 @@ Both of these will automatically be converted to **Miner** if the first line is 
 ***
 
 
-If both of the lines are correct then you should see the color of the two lines change. Also, when a player clicks on that sign, their job will change to whatever was specified on the second line.
+If both of the lines are correct, then you should see the color of the two lines change. Also, when a player clicks on that sign, their job will change to whatever was specified on the second line.
