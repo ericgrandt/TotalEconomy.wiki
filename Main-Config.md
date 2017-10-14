@@ -22,13 +22,15 @@ currency {
 }
 ```
 
-Currently Total Economy only supports a single currency. The settings that can be changed for this currency include:
+The settings that can be changed for each currency include:
 
 `currency-plural` - The plural form of the currency name (e.g. Dollars)  
 `currency-singular` - The singular form of the currency name (e.g. Dollar)  
-`symbol` - The currencies symbol (e.g. $)  
+`default` - Sets whether this currency is the default  
 `prefix-symbol` - Determines the location of the currency symbol. If true the symbol will be displayed to the left of the currency ($100). If false the symbol will be displayed to the right of the currency (100$).  
-`startbalance` - The starting balance for the currency
+`startbalance` - The starting balance for the currency  
+`symbol` - The currencies symbol (e.g. $)  
+`transferable` - Whether this currency can be transfered to other players or not
 
 ## Save Interval
 
