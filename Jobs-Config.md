@@ -42,4 +42,4 @@ Each job has a salary node that determines the amount of money that is paid to a
 
 ## Job Sets
 
-Each job has a list of sets that contain items that reward experience and money when an action is complete. More information on sets can be found on the [Job Sets]() wiki page.
+Each job has a list of sets that contain items that reward experience and money when an action is complete. More information on sets can be found on the [Job Sets](https://github.com/Erigitic/TotalEconomy/wiki/Job-Sets) wiki page.
