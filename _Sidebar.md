@@ -14,4 +14,4 @@
 * [Creating Jobs](https://github.com/Erigitic/TotalEconomy/wiki/Creating-Jobs)
 
 ## Shops
-* [Chest Shops]()https://github.com/Erigitic/TotalEconomy/wiki/Chest-Shops)
+* [Chest Shops](https://github.com/Erigitic/TotalEconomy/wiki/Chest-Shops)
