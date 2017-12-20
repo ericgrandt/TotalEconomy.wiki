@@ -14,7 +14,7 @@ If the command was successful, a message will be displayed confirming that the i
 
 ## Removing a Chest Shop
 
-In order to remove a chest shop, it must be completely empty. When it's empty, the owner of the chest shop can remove it by destroying it while sneaking.
+In order to remove a chest shop, it must be completely empty. When it's empty, the owner of the chest shop can destroy it just like they would a normal block.
 
 ## Removing Items
 
