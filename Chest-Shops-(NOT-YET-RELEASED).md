@@ -1,4 +1,5 @@
 # Chest Shops
+**This is an upcoming feature being added in Total Economy 1.8.0. If you'd like to try an early version, download it here: https://ore.spongepowered.org/Erigitic/Total-Economy/versions/1.8.0-dev.3**
 
 ## Buying and Stocking a Chest Shop
 
