@@ -66,7 +66,7 @@ Custom jobs can be created using the following steps:
             permission=""
         }
         salary=25
-        set=[
+        sets=[
             ores,
             mobs
         ]
