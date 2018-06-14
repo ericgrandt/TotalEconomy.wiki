@@ -29,5 +29,14 @@
 **Set Balance**  
 `totaleconomy.command.setbalance`
 
+**Shop**
+`totaleconomy.command.shop`
+
+**Shop Buy**
+`totaleconomy.command.shop.buy`
+
+**Shop Stock**
+`totaleconomy.command.shop.stock`
+
 **View Balance**  
 `totaleconomy.command.viewbalance`
