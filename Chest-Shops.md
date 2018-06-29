@@ -1,12 +1,12 @@
 # Chest Shops
 ## Buying and Stocking a Chest Shop
 
-By default, the cost of a chest shop is $1000. To buy a chest shop, place down a chest and run the command `/shop buy`.
+By default, the cost of a chest shop is $1000. To buy a chest shop, place down a chest and run the command `/shop buy` while looking at the chest.
 
 Once a chest shop has successfully been purchased, it can be stocked with items to sell:
 
 1. Hold the item you want to sell.
-2. Run the shop stock command: `/shop stock {QUANTITY} {PRICE}`.
+2. Run the shop stock command while looking at the chest: `/shop stock {QUANTITY} {PRICE}`.
 	* **The price set in the shop stock command is the price of a single item.**
 
 If the command was successful, a message will be displayed confirming that the item held in hand was stocked.
