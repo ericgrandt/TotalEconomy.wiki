@@ -1,6 +1,6 @@
 {PARAM} = Optional parameter
 
-### /balance {CURRENCY}
+## /balance {CURRENCY}
 
 totaleconomy.command.balance
 
